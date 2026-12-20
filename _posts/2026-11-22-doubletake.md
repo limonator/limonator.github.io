@@ -2,6 +2,10 @@
 title: "Explotación de *sshole"
 date: 2026-11-22 
 excerpt: "Reventando SSH!"
+header:
+    overlay_image: /assets/images/ctfs/asshole/banner.jpg
+    overlay_filter: 0.5 
+    teaser: /assets/images/ctfs/asshole/banner.jpg
 toc: true
 toc_label: "Contenido"
 toc_icon: "list"
