@@ -16,7 +16,7 @@ minimal_mistakes_skin    : "dark" # "air", "aqua", "contrast", "dark", "dirt", "
 
 # Site Settings
 locale                   : "es-EU"
-title                    : ""
+title                    : "" 
 title_separator          : "-"
 name                     : "Limonator"
 description              : "Pentesting, electrónica, CTFs y mucha curiosidad"
@@ -142,7 +142,7 @@ footer:
       # url:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      # url:
+      url: "https://github.io/limonator"
     - label: "GitLab"
       icon: "fab fa-fw fa-gitlab"
       # url:
